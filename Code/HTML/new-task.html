@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To do list</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Corben:wght@700&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="../CSS/styles.css" />
+  </head>
+  <body>
+    <div class="layout">
+      <aside class="sidebar">
+        <div class="sidebar__header">
+          <img src="../LOGO/logo.png" alt="logo" class="sidebar__logo" />
+          <span class="sidebar__title">Reminders</span>
+        </div>
+        <nav class="sidebar__nav" aria-label="Main navigation">
+          <a class="sidebar__link" href="dashboard.html"><span class="sidebar__icon">🏠</span><span>Dashboard</span></a>
+          <a class="sidebar__link" href="all-tasks.html"><span class="sidebar__icon">📋</span><span>All Tasks</span></a>
+          <a class="sidebar__link" href="history.html"><span class="sidebar__icon">🕑</span><span>History</span></a>
+        </nav>
+        <div class="sidebar__footer">
+          <button class="sidebar__utility" type="button"><span class="sidebar__icon">⚙️</span><span>Settings</span></button>
+          <button class="sidebar__utility" type="button"><span class="sidebar__icon">↪</span><span>Log out</span></button>
+        </div>
+      </aside>
+
+      <div class="content">
+        <header class="topbar">
+          <div class="topbar__left">
+            <h1 class="topbar__title">Hi, Bunhou</h1>
+            <div class="topbar__subtitle">New Task</div>
+          </div>
+          <div class="topbar__right">
+            <div class="search">
+              <span class="search__icon">🔍</span>
+              <input class="search__input" type="search" placeholder="Search..."/>
+            </div>
+            <a href="new-task.html" class="btn btn--primary"> + New Task </a>
+          </div>
+        </header>
+
+        <main>
+          <div class="card" style="max-width: 680px; margin: 0 auto">
+            <div class="card-header">
+              <h2 class="card-title">New task</h2>
+            </div>
+            <div style="padding: 16px 20px 14px">
+              <div class="modal-grid">
+                <div class="modal-left">
+                  <label class="field-label" for="task-title-input">Name of task</label>
+                  <input class="text-input" type="text" placeholder="Name of task" style="background: rgba(31, 41, 55, 0.5); border-color: rgba(148, 163, 184, 0.4); color: var(--text-primary); "/>
+                </div>
+                <div class="modal-right">
+                  <div class="modal-field-row">
+                    <div class="field-label">Day</div>
+                    <div class="chip-group" data-group="day">
+                      <input class="chip-toggle" type="radio" name="task-day" id="task-day-today" value="today" />
+                      <label class="chip" for="task-day-today">Today</label>
+
+                      <input class="chip-toggle" type="radio" name="task-day" id="task-day-tomorrow" value="tomorrow" />
+                      <label class="chip" for="task-day-tomorrow">Tomorrow</label>
+
+                      <input type="date" id="task-date-input" class="chip" style="background: rgba(31, 41, 55, 0.5); border-color: rgba(148, 163, 184, 0.4); color: var(--text-primary);"/>
+                    </div>
+                  </div>
+
+                  <div class="modal-field-row">
+                    <div class="field-label">Priority</div>
+                    <div class="chip-group" data-group="priority">
+                      <input class="chip-toggle" type="radio" name="task-priority" id="task-priority-high" value="High" />
+                      <label class="chip" for="task-priority-high">High</label>
+
+                      <input class="chip-toggle" type="radio" name="task-priority" id="task-priority-medium" value="Medium" />
+                      <label class="chip" for="task-priority-medium">Medium</label>
+
+                      <input class="chip-toggle" type="radio" name="task-priority" id="task-priority-low" value="Low" />
+                      <label class="chip" for="task-priority-low">Low</label>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="modal-field-column">
+                <label class="field-label" for="task-desc">
+                  Description
+                </label>
+                <textarea id="task-desc" class="modal-textarea" placeholder="Add description" style=" background: rgba(31, 41, 55, 0.5); border-color: rgba(148, 163, 184, 0.4); color: var(--text-primary); "></textarea>
+              </div>
+            </div>
+
+            <div style="padding: 10px 20px 14px; border-top: 1px solid rgba(31, 41, 55, 0.8); margin-top: 14px; display: flex; justify-content: flex-end; gap: 10px;">
+              <a href="dashboard.html" class="ghost-btn"> Cancel </a>
+              <a href="dashboard.html" class="primary-btn">Create task</a>
+            </div>
+            
+          </div>
+        </main>
+      </div>
+    </div>
+  </body>
+</html>

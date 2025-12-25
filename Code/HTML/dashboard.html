@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To do list</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Corben:wght@700&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="../CSS/styles.css" />
+  </head>
+  <body>
+    <div class="layout">
+      <aside class="sidebar">
+        <div class="sidebar__header">
+          <img src="../LOGO/logo.png" alt="logo" class="sidebar__logo" />
+          <span class="sidebar__title">Reminders</span>
+        </div>
+        <nav class="sidebar__nav" aria-label="Main navigation">
+          <a class="sidebar__link sidebar__link--active" href="dashboard.html">
+            <span class="sidebar__icon">🏠</span><span>Dashboard</span>
+          </a>
+          <a class="sidebar__link" href="all-tasks.html">
+            <span class="sidebar__icon">📋</span><span>All Tasks</span>
+          </a>
+          <a class="sidebar__link" href="history.html">
+            <span class="sidebar__icon">🕑</span><span>History</span>
+          </a>
+        </nav>
+        <div class="sidebar__footer">
+          <button class="sidebar__utility" type="button">
+            <span class="sidebar__icon">⚙️</span><span>Settings</span></button>
+          <button class="sidebar__utility" type="button">
+            <span class="sidebar__icon">↪</span><span>Log out</span></button>
+        </div>
+      </aside>
+
+      <div class="content">
+        <header class="topbar">
+          <div class="topbar__left">
+            <h1 class="topbar__title">Hi, Bunhou</h1>
+            <div class="topbar__subtitle">Dashboard</div></div>
+          <div class="topbar__right">
+            <div class="search">
+              <span class="search__icon">🔍</span>
+              <input class="search__input" type="search" placeholder="Search..." /></div>
+            <a href="new-task.html" class="btn btn--primary"> + New Task </a>
+          </div>
+        </header>
+
+        <main>
+          <div class="dashboard__grid">
+            <section class="card" aria-label="My tasks">
+              <div class="card-header">
+                <h2 class="card-title">My tasks<span class="card-count"> (3)</span></h2></div>
+                <ul class="task-list">
+                  <li class="task-item task-item--in-progress">
+                    <button class="task-item__check" type="button">✓</button>
+                    <div class="task-item__name">DSA Assignment</div>
+                    <div class="task-item__actions">
+                      <button class="icon-btn icon-btn--progress icon-btn--active" type="button">⚡</button>
+                      <button class="icon-btn" type="button">🗑</button></div>
+                  </li>
+                  <li class="task-item">
+                    <button class="task-item__check" type="button">✓</button>
+                    <div class="task-item__name">Review CA lesson </div>
+                    <div class="task-item__actions">
+                      <button class="icon-btn icon-btn--progress" type="button">⚡</button>
+                      <button class="icon-btn" type="button">🗑</button></div>
+                  </li>
+                  <li class="task-item">
+                    <button class="task-item__check" type="button">✓</button>
+                    <div class="task-item__name">Draw UI</div>
+                    <div class="task-item__actions">
+                      <button class="icon-btn icon-btn--progress" type="button">⚡</button>
+                      <button class="icon-btn" type="button">🗑</button></div>
+                  </li>
+                </ul>
+                <a href="new-task.html" class="task-list__add">
+                  <span class="task-list__add-icon">+</span><span>Add</span>
+                </a>
+            </section>
+
+            <div class="dashboard__side">
+              <section class="card calendar-card" aria-label="Calendar">
+                <div class="card-header">
+                  <div class="calendar__month">December 2025</div>
+                  <div class="calendar__nav">
+                    <button class="calendar__nav-btn" type="button"> < </button>
+                    <button class="calendar__nav-btn" type="button"> > </button>
+                  </div>
+                </div>
+                <table class="calendar" aria-label="December 2025">
+                  <thead>
+                    <tr>
+                      <th class="calendar__dow" scope="col">S</th>
+                      <th class="calendar__dow" scope="col">M</th>
+                      <th class="calendar__dow" scope="col">T</th>
+                      <th class="calendar__dow" scope="col">W</th>
+                      <th class="calendar__dow" scope="col">T</th>
+                      <th class="calendar__dow" scope="col">F</th>
+                      <th class="calendar__dow" scope="col">S</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td class="calendar__cell calendar__cell--muted">30</td>
+                      <td class="calendar__cell">1</td>
+                      <td class="calendar__cell">2</td>
+                      <td class="calendar__cell">3</td>
+                      <td class="calendar__cell">4</td>
+                      <td class="calendar__cell">5</td>
+                      <td class="calendar__cell">6</td>
+                    </tr>
+                    <tr>
+                      <td class="calendar__cell">7</td>
+                      <td class="calendar__cell">8</td>
+                      <td class="calendar__cell">9</td>
+                      <td class="calendar__cell">10</td>
+                      <td class="calendar__cell  calendar__cell--today">11</td>
+                      <td class="calendar__cell">12</td>
+                      <td class="calendar__cell">13</td>
+                    </tr>
+                    <tr>
+                      <td class="calendar__cell">14</td>
+                      <td class="calendar__cell">15</td>
+                      <td class="calendar__cell">16</td>
+                      <td class="calendar__cell">17</td>
+                      <td class="calendar__cell">18</td>
+                      <td class="calendar__cell">19</td>
+                      <td class="calendar__cell">20</td>
+                    </tr>
+                    <tr>
+                      <td class="calendar__cell">21</td>
+                      <td class="calendar__cell">22</td>
+                      <td class="calendar__cell">23</td>
+                      <td class="calendar__cell">24</td>
+                      <td class="calendar__cell">25</td>
+                      <td class="calendar__cell">26</td>
+                      <td class="calendar__cell">27</td>
+                    </tr>
+                    <tr>
+                      <td class="calendar__cell">28</td>
+                      <td class="calendar__cell">29</td>
+                      <td class="calendar__cell">30</td>
+                      <td class="calendar__cell">31</td>
+                      <td class="calendar__cell" aria-hidden="true"></td>
+                      <td class="calendar__cell" aria-hidden="true"></td>
+                      <td class="calendar__cell" aria-hidden="true"></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </section>
+
+              <section class="card status-card" aria-label="Task status overview">
+                  <div class="card-header">
+                    <h2 class="card-title">Task Status Overview</h2>
+                  </div>
+                  <div class="status-content">
+                    <div>
+                      <div class="status-ring" style="--angle-todo: 180deg; --angle-progress: 270deg;">
+                        <div class="status-ring-inner">
+                          <span class="status-total-label">4</span><span class="status-total-text">Tasks</span>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="status-legend">
+                      <div class="status-legend-row">
+                        <span class="status-dot" style="background-color: #f59e0b;"></span>
+                        <span>To Do</span>
+                        <span style="color: #cbd5e1;">50%</span>
+                      </div>
+                      <div class="status-legend-row">
+
+                        <span class="status-dot" style="background-color: #6366f1;"></span>
+                        <span>Progress</span>
+                        <span style="color: #cbd5e1;">25%</span>
+                      </div>
+                      <div class="status-legend-row">
+                        <span class="status-dot" style="background-color: #22c55e;"></span>
+                        <span>Done</span>
+                        <span style="color: #cbd5e1;">25%</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="status-footer">
+                    <div class="status-footer-item">
+                      <span>To Do</span>
+                      <span>2</span></div>
+                    <div class="status-footer-item">
+                      <span>Progress</span>
+                      <span>1</span></div>
+                    <div class="status-footer-item">
+                      <span>Done</span>
+                      <span>1</span></div>
+                  </div>
+              </section>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+  </body>
+</html>
